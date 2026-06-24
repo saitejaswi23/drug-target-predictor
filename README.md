@@ -10,17 +10,11 @@ A machine learning pipeline to predict drug-target interactions using molecular 
 - Interactive Streamlit web app for predictions
 
 ## Project Structure
-drug-target-predictor/
-
-├── app/            # Streamlit web app
-
-├── data/           # Raw and processed datasets
-
-├── models/         # Trained model files
-
-├── notebooks/      # Data pipeline scripts
-
-└── requirements.txt
+- `app/` — Streamlit web app
+- `data/` — Raw and processed datasets
+- `models/` — Trained model files
+- `notebooks/` — Data pipeline scripts
+- `requirements.txt` — Dependencies
 
 ## Tech Stack
 Python, RDKit, XGBoost, SHAP, Streamlit, ChEMBL API, Scikit-learn
