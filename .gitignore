@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+models/dti_model.pkl
+models/dti_model_v2.pkl
+data/X_features.npy
+data/X_features_v2.npy
+data/y_labels.npy
+data/y_labels_v2.npy

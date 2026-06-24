@@ -1,0 +1,8 @@
+Drug,Target,Indication,Approved,Predicted,Confidence,Correct
+Gefitinib,EGFR,Lung cancer,Yes,Active,82.90%,✓
+Erlotinib,EGFR,Lung cancer,Yes,Active,92.31%,✓
+Sorafenib,BRAF,Melanoma,Yes,Active,89.92%,✓
+Dabrafenib,BRAF,Melanoma,Yes,Inactive,35.91%,✗
+Sunitinib,VEGFR2,Renal cell carcinoma,Yes,Active,91.11%,✓
+Lapatinib,HER2,Breast cancer,Yes,Active,98.84%,✓
+Neratinib,HER2,Breast cancer,Yes,Active,91.06%,✓
